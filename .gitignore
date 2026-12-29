@@ -1,0 +1,11 @@
+node_modules/
+build/
+dist/
+coverage/
+/data/
+!src/data/
+bundle-stats.html
+.DS_Store
+*.log
+.env*
+!.env.example

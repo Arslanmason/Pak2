@@ -1,0 +1,309 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * PAK Engineering Ltd — Maritime Architectural Design Tokens
+ * Typography: Cinzel (Display / Maritime Authority), Plus Jakarta Sans (Body), JetBrains Mono (Tabular Specs)
+ * Palette: 60% Abyssal Navy (#050A14), 30% Hull Slate (#0A1526 / #0F1D32), 10% Brushed Brass (#D4AF37) & Signal Crimson (#C8102E)
+ */
+:root {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-heading: "Cinzel", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid typography scale using clamp() */
+  --fluid-text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --fluid-text-sm: clamp(0.84rem, 0.8rem + 0.2vw, 0.9375rem);
+  --fluid-text-base: clamp(0.95rem, 0.9rem + 0.25vw, 1.0625rem);
+  --fluid-text-lg: clamp(1.1rem, 1rem + 0.4vw, 1.25rem);
+  --fluid-text-xl: clamp(1.25rem, 1.12rem + 0.55vw, 1.5rem);
+  --fluid-text-2xl: clamp(1.45rem, 1.25rem + 0.85vw, 1.875rem);
+  --fluid-text-3xl: clamp(1.75rem, 1.45rem + 1.35vw, 2.375rem);
+  --fluid-text-4xl: clamp(2.15rem, 1.7rem + 2vw, 3.125rem);
+  --fluid-text-5xl: clamp(2.5rem, 1.95rem + 2.75vw, 4.15rem);
+  --fluid-text-hero: clamp(2.75rem, 2.1rem + 3.4vw, 4.65rem);
+}
+
+@theme {
+  --color-pak-blue: #0A1E3C;
+  --color-pak-abyss: #050A14;
+  --color-pak-hull: #0A1526;
+  --color-pak-slate: #0F1D32;
+  --color-pak-red: #C8102E;
+  --color-pak-gold: #D4AF37;
+  --color-pak-brass: #C5A059;
+  --color-pak-dark: #050A14;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-cinzel: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-heading: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --text-sm: clamp(0.84rem, 0.8rem + 0.2vw, 0.9375rem);
+  --text-base: clamp(0.95rem, 0.9rem + 0.25vw, 1.0625rem);
+  --text-lg: clamp(1.1rem, 1rem + 0.4vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.12rem + 0.55vw, 1.5rem);
+  --text-2xl: clamp(1.45rem, 1.25rem + 0.85vw, 1.875rem);
+  --text-3xl: clamp(1.75rem, 1.45rem + 1.35vw, 2.375rem);
+  --text-4xl: clamp(2.15rem, 1.7rem + 2vw, 3.125rem);
+  --text-5xl: clamp(2.5rem, 1.95rem + 2.75vw, 4.15rem);
+  --text-6xl: clamp(2.9rem, 2.2rem + 3.2vw, 4.75rem);
+  --text-7xl: clamp(3.25rem, 2.4rem + 3.8vw, 5.5rem);
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  background-color: #050A14;
+  color: #F8FAFC;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--fluid-text-base);
+  line-height: 1.65;
+  color: #F8FAFC;
+  background-color: #050A14;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* Maritime Typography Hierarchy */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-feature-settings: "lnum", "pnum";
+  text-wrap: balance;
+}
+
+h1, .font-heading-1 {
+  font-family: var(--font-serif);
+  font-size: var(--fluid-text-5xl);
+  line-height: 1.08;
+  letter-spacing: 0.015em;
+  font-weight: 700;
+}
+
+h2, .font-heading-2 {
+  font-family: var(--font-serif);
+  font-size: var(--fluid-text-4xl);
+  line-height: 1.14;
+  letter-spacing: 0.01em;
+  font-weight: 700;
+}
+
+h3, .font-heading-3 {
+  font-family: var(--font-serif);
+  font-size: var(--fluid-text-2xl);
+  line-height: 1.24;
+  letter-spacing: 0.005em;
+  font-weight: 600;
+}
+
+p, li, dd {
+  font-family: var(--font-sans);
+}
+
+.font-cinzel {
+  font-family: var(--font-serif) !important;
+}
+
+.font-jakarta {
+  font-family: var(--font-sans) !important;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Architectural Surface Utilities */
+.surface-abyss {
+  background-color: #050A14;
+}
+
+.surface-hull {
+  background-color: #0A1526;
+}
+
+.surface-slate {
+  background-color: #0F1D32;
+}
+
+.hairline-border {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F1D38E 50%, #C5A059 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* Global Focus Ring Accessibility */
+:focus-visible {
+  outline: 2px solid #D4AF37;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =========================================================================
+   WCAG 2.1 ACCESSIBILITY STYLES & OVERLAY SYSTEM
+   ========================================================================= */
+
+.a11y-high-dark {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+.a11y-high-dark body,
+.a11y-high-dark main,
+.a11y-high-dark section,
+.a11y-high-dark div:not([class*="z-50"]) {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+.a11y-high-dark a {
+  color: #FFE600 !important;
+  text-decoration: underline !important;
+}
+.a11y-high-dark button {
+  border: 2px solid #FFE600 !important;
+  color: #ffffff !important;
+}
+
+.a11y-high-light {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+.a11y-high-light body,
+.a11y-high-light main,
+.a11y-high-light section,
+.a11y-high-light div:not([class*="z-50"]) {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+.a11y-high-light a {
+  color: #001f66 !important;
+  text-decoration: underline !important;
+}
+.a11y-high-light button {
+  border: 2px solid #000000 !important;
+  color: #000000 !important;
+}
+
+.a11y-grayscale {
+  filter: grayscale(100%) !important;
+}
+
+.a11y-inverted {
+  filter: invert(100%) hue-rotate(180deg) !important;
+}
+.a11y-inverted img,
+.a11y-inverted video,
+.a11y-inverted canvas {
+  filter: invert(100%) hue-rotate(180deg) !important;
+}
+
+.a11y-yellow-black {
+  background-color: #000000 !important;
+  color: #ffff00 !important;
+}
+.a11y-yellow-black body,
+.a11y-yellow-black main,
+.a11y-yellow-black section,
+.a11y-yellow-black div:not([class*="z-50"]),
+.a11y-yellow-black p,
+.a11y-yellow-black span,
+.a11y-yellow-black h1,
+.a11y-yellow-black h2,
+.a11y-yellow-black h3 {
+  background-color: #000000 !important;
+  color: #ffff00 !important;
+}
+.a11y-yellow-black a {
+  color: #00ffff !important;
+  text-decoration: underline !important;
+}
+
+.a11y-dyslexic,
+.a11y-dyslexic * {
+  font-family: "Trebuchet MS", "Comic Sans MS", Arial, sans-serif !important;
+  letter-spacing: 0.06em !important;
+  word-spacing: 0.12em !important;
+  line-height: 1.8 !important;
+}
+
+.a11y-highlight-links a {
+  text-decoration: underline 3px #D4AF37 !important;
+  outline: 2px dashed #D4AF37 !important;
+  outline-offset: 3px !important;
+}
+
+.a11y-large-targets button,
+.a11y-large-targets a,
+.a11y-large-targets input,
+.a11y-large-targets select {
+  min-height: 48px !important;
+  min-width: 48px !important;
+}
+
+.a11y-reduce-motion *,
+.a11y-reduce-motion *::before,
+.a11y-reduce-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+.a11y-large-cursor,
+.a11y-large-cursor * {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 32 32'%3E%3Cpath fill='%23D4AF37' stroke='%23000' stroke-width='2.5' d='M2 2l9 26 4-10 11-4z'/%3E%3C/svg%3E"), auto !important;
+}
+
+@keyframes a11yPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.8), 0 0 20px rgba(212, 175, 55, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(212, 175, 55, 0), 0 0 35px rgba(212, 175, 55, 0.9);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.8), 0 0 20px rgba(212, 175, 55, 0.6);
+  }
+}
+
+.a11y-inspected-element {
+  outline: 3px solid #D4AF37 !important;
+  outline-offset: 4px !important;
+  animation: a11yPulse 1.2s infinite ease-in-out !important;
+  position: relative !important;
+  z-index: 45 !important;
+}

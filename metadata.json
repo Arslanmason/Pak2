@@ -1,0 +1,6 @@
+{
+  "name": "PAK Engineering Ltd",
+  "description": "PAK Engineering Ltd - Premier Marine Engineering, Ship Repairs, Vessel Building & Technical Consultancy at Naval Dockyard, Victoria Island, Lagos, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,60 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Default deny all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isSignedIn() &&
+        (request.auth.token.email == "biggiesmason@gmail.com" && request.auth.token.email_verified == true);
+    }
+
+    function isValidString(val, maxLen) {
+      return val is string && val.size() <= maxLen;
+    }
+
+    // Users collection
+    match /users/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow create, update: if isOwner(uid) 
+        && isValidString(request.resource.data.email, 256)
+        && request.resource.data.uid == uid;
+      allow delete: if isAdmin();
+    }
+
+    // Contact messages (Public submission with strict validation, Admin-only read/manage)
+    match /contact_messages/{messageId} {
+      allow create: if isValidString(request.resource.data.name, 200)
+        && isValidString(request.resource.data.email, 256)
+        && isValidString(request.resource.data.subject, 300)
+        && isValidString(request.resource.data.message, 5000);
+      allow read, update, delete: if isAdmin();
+    }
+
+    // Quote requests & Lead Management collection
+    // Public creation with strict schema constraints
+    // Admin-only access for listing, viewing, updating status/notes, and deleting
+    match /quote_requests/{requestId} {
+      allow create: if isValidString(request.resource.data.email, 256)
+        && isValidString(request.resource.data.phone, 50)
+        && isValidString(request.resource.data.vesselName, 200)
+        && isValidString(request.resource.data.projectDescription, 5000)
+        && (!('internalNotes' in request.resource.data) || request.resource.data.internalNotes == "")
+        && (!('assignedTeamMember' in request.resource.data) || request.resource.data.assignedTeamMember == "Unassigned" || request.resource.data.assignedTeamMember == "");
+      
+      // Strict access control: Only authenticated administrators can read or update lead enquiries
+      allow read, update, delete: if isAdmin();
+    }
+  }
+}

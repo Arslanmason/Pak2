@@ -1,0 +1,86 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "Information about the authenticated user",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase Auth UID", "maxLength": 128 },
+        "email": { "type": "string", "format": "email", "maxLength": 256 },
+        "displayName": { "type": "string", "maxLength": 200 },
+        "photoURL": { "type": "string", "maxLength": 1024 },
+        "createdAt": { "type": "string", "format": "date-time", "maxLength": 64 }
+      },
+      "required": ["uid", "email"]
+    },
+    "LeadEnquiry": {
+      "title": "B2B Lead Enquiry",
+      "description": "Qualified B2B marine engineering lead enquiry submission",
+      "type": "object",
+      "properties": {
+        "enquiryId": { "type": "string", "description": "Unique enquiry reference ID", "maxLength": 64 },
+        "dateSubmitted": { "type": "string", "description": "Date and time submitted", "maxLength": 64 },
+        "clientName": { "type": "string", "description": "Client full name", "maxLength": 200 },
+        "company": { "type": "string", "description": "Client company or organization", "maxLength": 200 },
+        "email": { "type": "string", "format": "email", "maxLength": 256 },
+        "phone": { "type": "string", "maxLength": 50 },
+        "country": { "type": "string", "maxLength": 100 },
+        "vesselName": { "type": "string", "maxLength": 200 },
+        "vesselType": { "type": "string", "maxLength": 200 },
+        "vesselLocation": { "type": "string", "maxLength": 300 },
+        "serviceRequested": { "type": "string", "maxLength": 200 },
+        "projectDescription": { "type": "string", "maxLength": 5000 },
+        "timeline": { "type": "string", "maxLength": 100 },
+        "attachments": { "type": "array" },
+        "status": { 
+          "type": "string", 
+          "enum": [
+            "NEW",
+            "UNDER REVIEW",
+            "CONTACTED",
+            "QUALIFIED",
+            "PROPOSAL SENT",
+            "IN PROGRESS",
+            "COMPLETED",
+            "CLOSED",
+            "DECLINED"
+          ] 
+        },
+        "internalNotes": { "type": "string", "maxLength": 5000 },
+        "assignedTeamMember": { "type": "string", "maxLength": 200 },
+        "lastUpdated": { "type": "string", "maxLength": 64 },
+        "source": { "type": "string", "maxLength": 100 }
+      },
+      "required": ["enquiryId", "clientName", "email", "phone", "vesselName", "serviceRequested", "projectDescription", "status"]
+    },
+    "ContactMessage": {
+      "title": "Contact Message",
+      "description": "Public contact enquiry submission",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "maxLength": 200 },
+        "email": { "type": "string", "maxLength": 256 },
+        "phone": { "type": "string", "maxLength": 50 },
+        "subject": { "type": "string", "maxLength": 300 },
+        "message": { "type": "string", "maxLength": 5000 },
+        "status": { "type": "string", "maxLength": 50 },
+        "createdAt": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["name", "email", "subject", "message"]
+    }
+  },
+  "firestore": {
+    "/users/{uid}": {
+      "schema": "User",
+      "description": "User profile documents"
+    },
+    "/quote_requests/{requestId}": {
+      "schema": "LeadEnquiry",
+      "description": "B2B marine engineering quote requests and lead management collection"
+    },
+    "/contact_messages/{messageId}": {
+      "schema": "ContactMessage",
+      "description": "Enquiry messages submitted by website visitors"
+    }
+  }
+}

@@ -1,0 +1,2318 @@
+{
+  "total_records": 221,
+  "publish_ready_count": 161,
+  "review_queue_count": 60,
+  "strict_needs_review_true_count": 37,
+  "manifest": [
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.27.13.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Propeller Shaft Lathe Machining",
+      "technical_description": "A long marine shaft supported in a steady rest on a horizontal workshop lathe during machining, with technicians in hard hats monitoring the setup. This frame is slightly blurry and appears to be a duplicate angle of image 06.27.14.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.27.14.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Propeller Shaft Lathe Machining",
+      "technical_description": "Clearer view of the marine shaft mounted inside a steady rest on a horizontal lathe bed with metal shavings visible beneath the workpiece, attended by workshop personnel.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.27.23.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Four-Blade Propeller on Balancing Stand",
+      "technical_description": "A four-blade bronze marine propeller fitted onto a mandrel shaft resting on steel A-frame supports in the workshop, with reddish dye or coating residue visible across the blade surfaces.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.27.24 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Propeller Blade Grinding and Inspection",
+      "technical_description": "A bronze marine propeller resting on the workshop floor showing ground blade surfaces and white residue consistent with non-destructive testing (NDT) developer or polishing compound. A machined shaft is visible in the background.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.27.24.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Threaded End of Marine Shaft",
+      "technical_description": "Close-up of the freshly machined, finely threaded end of a cylindrical marine shaft resting on the workshop floor, coated in a light protective or inspection finish.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.30.17 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Close-Up of Propeller Blade Finishing",
+      "technical_description": "Close-up view of a bronze propeller blade resting on timber blocks showing grinding marks, weld-dressed areas, and white inspection or compound residue along the blade face and tip.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.30.17.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Stern Tube Shaft Withdrawal in Drydock",
+      "technical_description": "Workers on scaffolding beneath a vessel's stern in drydock handling a propeller shaft extending from the stern tube, rigged with lifting slings and chain blocks alongside the rudder blade.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.32.55.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "SKF Shaft Roller Bearing Inspection",
+      "technical_description": "Close-up of a mounted SKF roller bearing packed with blue grease on a shaft journal. The engraved marking on the outer ring appears partially blurred; confirm the exact bearing designation before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.32.56.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Shaft Bearing Outer Ring Inspection",
+      "technical_description": "Close-up of the outer ring of a shaft bearing seated inside its open lower housing, showing surface wear and discoloration marks along with traces of blue grease.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.33.00 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Intermediate Shaft Bearing and Liner",
+      "technical_description": "Shaft bearing assembly exposed in its open lower pillow-block housing with a protective diamond-plate guard behind it and a bronze/brass shaft liner visible in the foreground.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.33.00.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Intermediate Shaft Bearing and Liner",
+      "technical_description": "Alternate angle of the exposed shaft bearing seated in its open lower pillow-block housing, with a protective diamond-plate guard behind it and a bronze/brass shaft liner visible in the foreground.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.35.38.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Stock Rigging in Drydock",
+      "technical_description": "Close-up of a tapered rudder stock suspended beneath the vessel's stern using lifting slings and chain blocks, with 'PF' and 'PD' chalked onto its lower flange.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.35.39.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Stock Removal in Drydock",
+      "technical_description": "Wide view of technicians on scaffolding operating chain blocks to lower or hoist a tapered rudder stock beneath the hull opening, with the detached rudder blade resting on the dock floor below and the propeller visible to the left.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.38.43.jpeg",
+      "suggested_tab": "Deck Machinery",
+      "folder_name": "deck-machinery",
+      "service_title": "Pinion Gear Shaft Journal Inspection",
+      "technical_description": "Close-up of a keyed shaft journal directly adjacent to a spur gear, showing a wire rope sling attached and worn/ground surface buildup ready for restoration. Confirm the exact machinery source (e.g., windlass, winch, or steering gear).",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.38.44 (1).jpeg",
+      "suggested_tab": "Deck Machinery",
+      "folder_name": "deck-machinery",
+      "service_title": "New vs. Old Bronze Bushing Comparison",
+      "technical_description": "A corroded, worn bronze bushing stacked directly on top of a newly machined bright bronze replacement bushing resting on a steel plate scattered with metal shavings.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.38.44 (2).jpeg",
+      "suggested_tab": "Deck Machinery",
+      "folder_name": "deck-machinery",
+      "service_title": "Machined Bronze Split Bushings",
+      "technical_description": "Two newly machined bronze split bushings fitted with locating pins alongside two worn dark bushings on a workshop bench, with a green-painted bearing housing in the background.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.38.44.jpeg",
+      "suggested_tab": "Deck Machinery",
+      "folder_name": "deck-machinery",
+      "service_title": "Disassembled Gear Shaft and Housing",
+      "technical_description": "A green-painted keyed shaft with an integral spur gear rigged with a wire rope sling on a wooden pallet, placed next to its green-painted bearing housing cap and a slotted coupling sleeve.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.38.45.jpeg",
+      "suggested_tab": "Deck Machinery",
+      "folder_name": "deck-machinery",
+      "service_title": "Gear Shaft Runout Check on Lathe",
+      "technical_description": "The green-painted spur gear shaft chucked inside a four-jaw lathe chuck, with a magnetic-base alignment indicator positioned near the gear teeth to check trueness before machining.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.38.46 (1).jpeg",
+      "suggested_tab": "Welding & Steelwork",
+      "folder_name": "welding-and-steelwork",
+      "service_title": "Welded Keyed Hub Mounted on Lathe",
+      "technical_description": "A heavy keyed steel coupling hub featuring a freshly deposited circumferential weld bead, mounted in a four-jaw lathe chuck adjacent to the tool post for finish machining.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.38.46 (2).jpeg",
+      "suggested_tab": "Welding & Steelwork",
+      "folder_name": "welding-and-steelwork",
+      "service_title": "Shaft Journal Weld Buildup Repair",
+      "technical_description": "Close-up of a spur gear shaft resting on the ground with rough weld buildup deposited along the journal immediately adjacent to the gear teeth prior to lathe machining.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.38.46.jpeg",
+      "suggested_tab": "Deck Machinery",
+      "folder_name": "deck-machinery",
+      "service_title": "Welded Gear Shaft Alignment Check",
+      "technical_description": "The green-painted spur gear shaft mounted in a lathe chuck with a magnetic-base surface gauge checking the weld-repaired journal next to the gear teeth, monitored by workshop technicians.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.38.47 (1).jpeg",
+      "suggested_tab": "Welding & Steelwork",
+      "folder_name": "welding-and-steelwork",
+      "service_title": "Gear Shaft Heating or Welding",
+      "technical_description": "Low-light shot of the green-painted spur gear shaft wrapped with protective cloth on one side, with a glowing hot area visible on the opposite journal next to the gear teeth. Confirm whether this shows weld buildup or thermal straightening/heating.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.38.47.jpeg",
+      "suggested_tab": "Deck Machinery",
+      "folder_name": "deck-machinery",
+      "service_title": "Worn Split Bronze Bushings Removed",
+      "technical_description": "Four heavily worn and tarnished bronze split bushing halves laid out on the workshop floor after removal, showing oil holes, locating pins, and green paint residue on the flange edges.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.41.19.jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Multi-Stage Pump Rotor Assembly",
+      "technical_description": "Disassembled centrifugal pump shaft fitted with two bronze/brass impellers resting on a wooden surface, showing machined bearing journals, keyway, and threaded locking section.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.41.20 (1).jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Split-Case Pump Rotor Inspection",
+      "technical_description": "Two-stage centrifugal pump impeller assembly resting inside the open lower half of its split-case housing, showing surface corrosion and scaling across the impellers and internal volutes.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.41.20 (2).jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Close-Up of Corroded Pump Impellers",
+      "technical_description": "Side close-up of the two shrouded centrifugal pump impellers on the shaft inside the split-case housing, showing heavy corrosion spotting and wear along the shrouds and vanes.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.41.20 (3).jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Pump Shaft Sleeve and Locknut",
+      "technical_description": "Close-up of the pump shaft end seated in the open casing flange, displaying a worn bronze shaft sleeve, wear ring, and slotted retaining nut.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.41.20.jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Pump Mechanical Seal Inspection",
+      "technical_description": "Close-up of the pump shaft mechanical seal assembly showing the corroded coil spring, seal faces, wear ring, and scored shaft journal inside the lower pump casing.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.43.18 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Bolted Oval Deck Manhole Cover",
+      "technical_description": "Oval steel manhole/tank access cover bolted to a weathered green-and-primer-painted vessel deck, fitted with two welded grab handles and showing localized rust near the lower bolt perimeter.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.43.18 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Deck Access Hatch with Dogs",
+      "technical_description": "Circular bolted steel deck plate coated in red oxide primer, fitted with a raised cylindrical tank access hatch and a hinged blue cover secured by four wing-nut clamping dogs.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.43.18.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Open Deck Manhole Tank Access",
+      "technical_description": "Oval steel manhole cover unbolted and laid aside on a vessel deck, exposing the dark tank interior, lower lightening hole, and fixed vertical steel access ladder.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.43.19.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Bolted Deck Hatch Inspection",
+      "technical_description": "Close-up of the perimeter stud bolts on a red-oxide-primed circular deck plate supporting a raised blue cylindrical hatch fitted with wing-nut clamping dogs.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.45.45 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Propeller & Stern Frame in Drydock",
+      "technical_description": "View of a four-blade bronze propeller mounted on the stern of a freshly coated red hull in drydock, showing draft marks (3M\u20135M), scaffolding below, and white inspection/grinding residue along the blade edges and hub.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.45.45 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Blade with Sacrificial Anodes",
+      "technical_description": "Close-up of a freshly coated red rudder blade fitted with bolted silver sacrificial anodes alongside the vessel's bronze propeller and drydock scaffolding.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.45.45.jpeg",
+      "suggested_tab": "Other",
+      "folder_name": "other",
+      "service_title": "Engineer Portrait Beneath Drydocked Stern",
+      "technical_description": "Portrait photo of a marine technician in coveralls standing inside the drydock directly in front of the vessel's rudder, sacrificial anodes, and four-blade propeller. Better suited for an 'About Us' or team section rather than a service gallery.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.48.03 (1).jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Heat Exchanger Tube Sheet Coating",
+      "technical_description": "Close-up of a shell-and-tube heat exchanger tube sheet coated with a thick grey repair compound/epoxy around the open tube ends, surrounded by rusted flange studs and nuts.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.48.03.jpeg",
+      "suggested_tab": "Piping & Valves",
+      "folder_name": "piping-and-valves",
+      "service_title": "Pressure Gauge Mounted on Test Pipe",
+      "technical_description": "Dual-scale (bar/psi) IKRON pressure gauge reading zero, welded via a hex fitting onto a weathered steel pipe for pressure or hydrostatic testing.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.48.04 (1).jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Heat Exchanger Tube Bundle Inspection",
+      "technical_description": "Open shell-and-tube heat exchanger displaying an exposed bundle of copper-alloy tubes with purple inserts/plugs in selected tube ends, positioned above the removed perforated tube sheet resting on the ground.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.48.04 (2).jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Heat Exchanger Tube Sheet Assembly",
+      "technical_description": "Side view of a copper-alloy heat exchanger tube bundle extending through a steel tube sheet held in alignment on a threaded flange stud bolt.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.48.04 (3).jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Plugged & Corroded Heat Exchanger Sheet",
+      "technical_description": "Heavy scaling, corrosion, and numerous plugged tube ends across a disassembled shell-and-tube heat exchanger tube sheet prior to cleaning or retubing.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.48.04.jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Heat Exchanger Bundle & Gasket",
+      "technical_description": "Alternate angle of the open shell-and-tube heat exchanger displaying copper-alloy tubes with purple inserts/plugs in selected ends and a black 'EBI SEAL UNIVERSAL GASKET' seated on the flange face, beside the removed perforated tube sheet.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.48.05.jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Fouled Heat Exchanger Tube Sheet",
+      "technical_description": "Front view of a corroded two-pass heat exchanger tube sheet with a horizontal divider plate. The upper section shows open and plugged/scaled tubes, while the lower section is heavily packed with debris and rust fouling prior to cleaning.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.50.17 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Stock & Bearing Fit-Up",
+      "technical_description": "View of a machined rudder stock being lowered or positioned into a bronze/brass bearing ring atop a red-coated rudder blade marked '2 M', rigged with chain blocks alongside a white component labeled 'STBD'.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.50.17.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Stock Bearing Assembly",
+      "technical_description": "Unobstructed close-up of the rudder stock seated inside the new bronze/brass bearing ring on top of the red rudder housing, next to the white 'STBD'-marked assembly and chain-block rigging.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.50.20 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Threaded Rudder Stock Alignment",
+      "technical_description": "Elevated view showing the threaded lower end of the rudder stock suspended directly above the open bronze/brass bearing housing on the red rudder blade during drydock installation or removal.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.50.20 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Drydock Team Beside Stern Rudder",
+      "technical_description": "Technicians and a supervisor standing on the drydock floor beside scaffolding around a vessel's stern, with a bronze propeller and weathered rudder assembly visible in the background.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.50.20 (3).jpeg",
+      "suggested_tab": "Other",
+      "folder_name": "other",
+      "service_title": "Engineer Portrait During Drydock Welding",
+      "technical_description": "Portrait photo of a marine technician in a yellow hard hat in drydock, with scaffolding, twin propellers, and an active welding arc visible behind him. Better suited for an 'About Us' or team section rather than a service gallery.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.50.20 (4).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Twin-Screw Stern Drydock Repairs",
+      "technical_description": "Wide view of a vessel's twin-screw stern in drydock surrounded by scaffolding, with technicians working on both rudder blades and performing active arc welding on the starboard rudder.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.50.20.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Bearing Fit-Up Monitoring",
+      "technical_description": "Close-up of the rudder stock aligned inside the bronze/brass bearing ring next to the white 'STBD' assembly, with a technician observing behind the chain-block rigging.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.50.21.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Scaffolding Around Twin Rudders",
+      "technical_description": "Wide shot of a drydocked twin-screw vessel showing stern draft marks (5M\u20136M), marine fouling on the hull and rudders, and technicians on scaffolding servicing both propeller and rudder assemblies.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.52.29.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Drydocked Tug Stern and Nozzles",
+      "technical_description": "Wide stern view of a twin-screw vessel in drydock fitted with shrouded propellers (Kort nozzles), surrounded by scaffolding with technicians inspecting and working around the rudders and hull underside.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.52.30 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Port Stern Nozzle Scaffolding View",
+      "technical_description": "Slightly shifted wide angle focusing on the port side of the drydocked vessel's stern, showing the shrouded propeller, scaffolding, and two personnel standing on the dock floor beneath the hull.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.52.30 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Drydocked Vessel Stern Overview",
+      "technical_description": "Full stern view of the drydocked twin-screw vessel with both shrouded propellers, rudders, and scaffolding visible. Very similar framing to 06.52.29 and 06.52.30.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.52.30.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Drydocked Vessel Stern Overview",
+      "technical_description": "Alternate frame of the full stern view showing the vessel's twin shrouded propellers, scaffolding, and dock crew. Nearly identical to 06.52.30 (2).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.52.31 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Removal Behind Kort Nozzle",
+      "technical_description": "Low-angle view of a detached rudder blade rigged with chain blocks in front of a shrouded propeller (Kort nozzle), with the exposed rudder trunk flange visible on the hull above.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.52.31.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Vessel Bow on Keel Blocks",
+      "technical_description": "Front view of a tug/offshore vessel resting on concrete keel blocks in drydock, showing heavy rubber bow fendering, bow thruster tunnel grating, draft marks, and weathered anti-fouling coating.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.52.32.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Rigging Work on Scaffolding",
+      "technical_description": "Close-up of a technician standing on scaffolding beside the upper edge of a rudder blade suspended on chain blocks under the hull, with grinding or welding sparks visible to the right.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.55.26 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Worn Cutless Bearing Inspection",
+      "technical_description": "End view looking through a worn rubber-lined fluted cutless bearing inside a bronze shell mounted in a shaft strut/A-bracket, showing residue and wear along the internal water grooves.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.55.26 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "New Cutless Bearing Installed",
+      "technical_description": "End view of a newly fitted, clean black rubber-lined fluted cutless bearing inside a bright bronze shell housed in the shaft strut/A-bracket. Pairs well as an 'after' shot with 06.55.26 (1).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.55.26 (3).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Hydraulic Pressing of Cutless Bearing",
+      "technical_description": "Technicians pressing a bronze-shelled cutless bearing into the shaft strut boss using a hydraulic jack/ram and a thick circular steel pressing plate.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.55.26.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Removed Flanged Sleeves and Rings",
+      "technical_description": "Four black-coated four-bolt flanged cylindrical sleeves laid out on a white surface next to a pile of corroded silver-grey metallic rings. Confirm the exact component identity (e.g., stern tube seal housings, anodes, or retaining rings) before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.55.27 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Propeller Dye Penetrant NDT (Outer)",
+      "technical_description": "Four-blade bronze marine propeller on the workshop floor marked 'OUTER' on one blade, coated with white developer and red/magenta dye penetrant around the blade edges and hub fillet for non-destructive crack inspection.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.55.27 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Propeller Dye Penetrant NDT (Inner)",
+      "technical_description": "Four-blade bronze marine propeller on the workshop floor marked 'INNER' on one blade, showing ground surfaces treated with white developer and reddish penetrant residue during NDT inspection.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.55.27 (3).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Magnetic Particle Inspection on Shaft",
+      "technical_description": "Close-up of a gloved technician applying a green Magnaflux magnetic yoke (with calibration sticker) across a white-contrast-coated marine shaft journal during magnetic particle inspection (MPI).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.55.27.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "NDT Developer Application on Rudder Stocks",
+      "technical_description": "A technician in orange coveralls and a hard hat spraying white NDT developer from an aerosol can along two rudder stocks still attached to their rudder blades resting on timber blocks.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.55.28 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Cutless Bearing Bore Measurement",
+      "technical_description": "Top-down view of a vernier caliper measuring the internal diameter of a new fluted rubber-lined bronze cutless bearing standing vertically on a wooden deck.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.55.28.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Cutless Bearing Dimension Check",
+      "technical_description": "Side-angled view of a vernier caliper positioned across the rim of the new bronze-shelled cutless bearing to verify clearance and sizing prior to installation.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.47.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Propeller Blade Polishing in Nozzle",
+      "technical_description": "Technician in a red hard hat and mask using a handheld grinder to dress and polish the bronze blades of a four-blade bolted-hub propeller mounted inside a grey Kort nozzle in drydock.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.48 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Polished CPP Propeller in Kort Nozzle",
+      "technical_description": "Direct aft view inside a grey Kort nozzle showing a four-blade bolted-hub bronze propeller behind a vertical rudder post/strut, with freshly ground and polished blade faces.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.48 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Completed Nozzle & Propeller Assembly",
+      "technical_description": "Wide aft view through drydock scaffolding of the freshly coated grey Kort nozzle housing the polished four-blade bronze propeller.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.48.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Propeller Blade Polishing in Nozzle",
+      "technical_description": "Technician in a red hard hat and mask using a handheld grinder to dress and polish a four-blade bolted-hub propeller inside a grey Kort nozzle. Nearly identical frame to 06.57.47.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.49.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Removed Bow Thruster Gear Unit",
+      "technical_description": "Red-coated bow thruster gear pod resting on wooden dunnage wrapped in lifting slings, exposing the circular mounting flange, bolt holes, hydraulic fittings, and keyed input shaft.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.50.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Bow Thruster Flange and Shaft",
+      "technical_description": "Closer view of the removed bow thruster gear unit flange, hydraulic ports, and keyed shaft resting on timber blocks. Nearly identical framing to 06.57.49 and 06.57.51.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.51 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Thruster Rigging Under Hull Tunnel",
+      "technical_description": "Drydock crew working together to rig chain blocks directly beneath the vessel's bow thruster tunnel opening, with the removed thruster gear unit visible on the ground to the right.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.51 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Bow Thruster Pod Removal in Drydock",
+      "technical_description": "Elevated wide view of technicians guiding the removed bow thruster gear unit suspended from a hull-mounted chain block directly below the open thruster tunnel.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.51.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Bow Thruster Flange and Shaft",
+      "technical_description": "Alternate frame of the removed bow thruster gear pod showing the mounting flange, bolt circle, and keyed input shaft on wooden dunnage. Duplicate angle of 06.57.50.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.52 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Removed Bow Thruster Propeller",
+      "technical_description": "Four-blade bronze bow thruster propeller resting flat on the dock floor, chalk-marked 'F BT1' on one blade with barnacle fouling visible around the central hub.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.52 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Bow Thruster Housing on Dunnage",
+      "technical_description": "Red-coated bow thruster gear pod laid horizontally on timber blocks wrapped in lifting straps, showing marine fouling along the lower casing and a plastic-wrapped shaft end.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.52.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Bow Thruster Pod Removal in Drydock",
+      "technical_description": "Slightly shifted frame of the drydock crew guiding the suspended bow thruster gear unit below the open hull tunnel. Nearly identical to 06.57.51 (2).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.53 (1).jpeg",
+      "suggested_tab": "Electrical & Automation",
+      "folder_name": "electrical-and-automation",
+      "service_title": "Thruster Electric Motor Alignment",
+      "technical_description": "Technicians inside the machinery space positioning a large grey cylindrical electric motor with a blue shaft coupling, suspended on lifting rigging. Confirm whether it is the bow thruster drive motor or another auxiliary motor.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.53.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "In-Tunnel Bow Thruster Service",
+      "technical_description": "Three technicians working inside a vessel's bow thruster tunnel around the propeller blades and exposed central hub flange.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.59.03 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Freshly Painted Vessel Bow in Drydock",
+      "technical_description": "Front view of the drydocked vessel showing newly applied orange topside and dark red anti-fouling coatings, clean draft marks, and anchor pockets.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.59.03.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Repainted Stern & Kort Nozzles",
+      "technical_description": "Wide stern view after hull coating, showing fresh yellow and orange transom paint, dark red anti-fouling on the hull and twin Kort nozzles, polished propellers, and port ('P') and starboard ('S') rudders.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.59.04 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Freshly Painted Vessel Bow in Drydock",
+      "technical_description": "Slightly wider front view of the repainted vessel sitting on keel blocks inside the drydock, with another vessel's hull partially visible on the right. Similar to 06.59.03 (1).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.59.04 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Installation Behind Kort Nozzle",
+      "technical_description": "Technicians working from drydock scaffolding with chain blocks to lift and align a rudder blade directly aft of a red-coated Kort nozzle and four-blade propeller.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.59.04 (3).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Installation Behind Kort Nozzle",
+      "technical_description": "Alternate frame of technicians rigging and positioning the rudder blade in front of the Kort nozzle using chain blocks. Nearly identical to 06.59.04 (2).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.59.04.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Freshly Painted Vessel Bow in Drydock",
+      "technical_description": "Alternate front view of the repainted orange-and-red vessel resting on keel blocks in drydock. Very similar framing to 06.59.03 (1) and 06.59.04 (1).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.00.19 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Pressure Test Gauge Setup",
+      "technical_description": "Close-up of a technician holding a pressure gauge and hose manifold connected to a test port on a steel rudder blade during pressure tightness testing, with a Kort nozzle visible behind.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.00.19 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Port Rudder 0.20 Bar Pressure Test",
+      "technical_description": "Close-up of the pressure gauge, valve, and hose assembly connected to the port rudder blade chalk-marked 'P' and '0.20 bar' for tightness verification.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.00.19.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder 0.2 Bar Test Documentation",
+      "technical_description": "Supervisor in white coveralls and safety vest checking the 0.2 bar pressure test setup on a steel rudder blade with the connected test hose and pressure gauge.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.00.20.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder 0.2 Bar Pressure Test Port",
+      "technical_description": "Close-up of the test hose, valve, and quick-disconnect fitting installed into a steel rudder blade chalk-marked '0.2 Bar' for tightness verification during drydocking.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.52.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Propeller Shaft Rigging in Drydock",
+      "technical_description": "Wide view of the stern shaft and bolted bronze propeller supported outside the vessel while drydock technicians rig chain blocks from the hull to withdraw or align the shaft assembly through the stern tube.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.53 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Propeller Hub Inspection",
+      "technical_description": "Supervisors in coveralls and white hard hats inspecting the bolted bronze hub and nose cone of a controllable-pitch propeller (CPP) resting on blocks in drydock.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.53.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Shaft & Hub Assembly",
+      "technical_description": "Side view of the propeller shaft and protective plastic-wrapped seal/coupling area joining the bolted bronze CPP hub, with a technician checking the underside in drydock.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.54 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Suspended CPP Hub Flange Face",
+      "technical_description": "Direct end-on view of a freshly machined bronze controllable-pitch propeller hub flange suspended on chain blocks in drydock, showing the bolt circle, central shaft stub, and internal pockets.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.54.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Hub Oil Pressure Test",
+      "technical_description": "Close-up of a pressure gauge, red shut-off valve, and hose connected to the bottom of a bolted bronze CPP hub (marked '5S') to perform a pressure tightness check, with heavy anchor chain visible behind.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.55 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Wrapped CPP Hub & Blade Bolts",
+      "technical_description": "Overhead view of the machined bronze CPP hub wrapped in protective plastic film with a set of clean mounting bolts and hardware laid on top prior to installation.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.55.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Suspended CPP Hub Flange Face",
+      "technical_description": "Slightly closer alternate angle of the machined bronze CPP hub flange suspended on chain blocks in drydock. Nearly identical to 07.02.54 (1).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.56 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Hub Internal Threads Close-Up",
+      "technical_description": "Close-up shot looking inside the machined CPP hub housing, showing clean threaded bolt holes along the bronze flange rim and the central shaft nut/collar. Slightly soft focus.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.56.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Blade Dye Penetrant NDT",
+      "technical_description": "Single detached bronze CPP blade resting on timber blocks, coated with white NDT developer and reddish dye penetrant residue around the blade surface and three-hole mounting foot. Slightly blurry image.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.57 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Hub Internal Mechanism & Nut",
+      "technical_description": "Close-up of the interior of a machined bronze controllable-pitch propeller (CPP) hub stamped 'STARBOARD' and chalk-marked '5S', showing the sliding blocks, central shaft, and a heavy flat spanner fitted onto the locking nut.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.57.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Detached CPP Blades After NDT",
+      "technical_description": "Row of four detached bronze CPP blades lined up upright on the workshop floor, coated with white NDT developer and reddish dye penetrant residue from crack inspection.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.58 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Sliding Block & Blade Carrier (STBD)",
+      "technical_description": "Overhead view of a machined CPP sliding block marked 'STBD' resting on a bolt-holed blade carrier plate beside a toothed gear/bearing ring.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.58 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Sliding Block & Flange Inspection",
+      "technical_description": "Top-down view of a machined CPP sliding block marked 'STBD' resting on a plastic-wrapped blade carrier flange with exposed threaded bolt holes.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.58.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Sliding Block & Carrier Plate",
+      "technical_description": "Alternate overhead view of the 'STBD'-marked CPP sliding block resting on the machined blade carrier flange showing bolt holes and minor surface staining prior to cleaning.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.05.57.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Hub Rigging for Disassembly",
+      "technical_description": "Technician on scaffolding beside a heavily fouled CPP propeller hub rigged with yellow and brown lifting slings and chain blocks, with guide bolts threaded into the exposed blade mounting port.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.05.58 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Hub & Tailshaft Rigging",
+      "technical_description": "Slightly wider view of the fouled CPP hub suspended on lifting slings and chain blocks in drydock, showing the connected tailshaft and a Kort nozzle in the background.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.05.58 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Hub on Blocks With Blade Removed",
+      "technical_description": "Wide view of the marine-fouled CPP hub and tailshaft resting on timber cribbing in drydock after removal of a blade, exposing the machined blade seat and bolt holes.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.05.58 (3).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Open CPP Blade Mounting Port",
+      "technical_description": "Close-up of an exposed CPP hub blade mounting port displaying the bronze sealing ring, bolt hole circle, and barnacle fouling on the surrounding hub casing.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.05.58.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Starboard CPP Blade Removal",
+      "technical_description": "Two technicians guiding a vertical propeller blade rigged with a yellow lifting sling above the fouled starboard CPP hub (chalk-marked 'STB') with the side blade port exposed.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.05.59.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Open CPP Blade Mounting Port",
+      "technical_description": "Close-up of the exposed CPP hub blade mounting port showing the bronze sealing ring, bolt hole circle, and barnacle fouling on the hub casing. Very similar framing to 07.05.58 (3).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.06.40 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Tailshaft Withdrawal in Drydock",
+      "technical_description": "Wide view of the long propeller tailshaft extending out from the vessel's stern tube through the Kort nozzle while technicians work on scaffolding and drydock crew pass in the foreground.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.06.40 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Suspended Propeller & Tailshaft Removal",
+      "technical_description": "Fouled four-blade propeller and connected tailshaft suspended in lifting slings outside the vessel's stern during drydock withdrawal, with technicians observing below.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.06.40.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Suspended Propeller & Tailshaft Removal",
+      "technical_description": "Alternate frame of the fouled four-blade propeller and tailshaft suspended in lifting slings outside the stern. Nearly identical to 07.06.40 (2).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.06.41 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Guiding Tailshaft Into Kort Nozzle",
+      "technical_description": "Technicians standing on scaffolding guiding the suspended tailshaft supported by chain-block lifting slings directly in front of the stern Kort nozzle opening.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.06.41.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Rigged Fouled Propeller Hub",
+      "technical_description": "Low-angle close-up of the heavily fouled four-blade propeller hub secured in lifting slings beneath the vessel's stern during drydock removal.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.08.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Offshore Vessel Bow in Drydock",
+      "technical_description": "Elevated bow-on view of the vessel 'OOC COUGAR' resting inside the concrete drydock, showing its bulbous bow, blue topside, and red anti-fouling hull.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.09 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Rigging & Anode Fit-Up",
+      "technical_description": "Four technicians working from scaffolding beneath the hull with chain blocks around a newly coated red rudder blade fitted with white sacrificial anodes.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.09 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Stock Bearing Fit-Up (STBD)",
+      "technical_description": "Close-up of the machined rudder stock seated inside its bronze bearing ring atop the red rudder blade marked '2 M', beside the white 'STBD'-marked assembly and chain-block rigging.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.09.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Rigging & Anode Fit-Up",
+      "technical_description": "Alternate frame of the technicians on scaffolding working with chain blocks around the red rudder blade fitted with sacrificial anodes. Nearly identical to 07.13.09 (1).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.13 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Stock & Bronze Bearing Fit-Up",
+      "technical_description": "Tighter close-up of the machined rudder stock seated inside its bronze bearing ring atop the red-coated rudder blade, alongside the white 'STBD'-marked assembly and chain-block rigging.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.13 (2).jpeg",
+      "suggested_tab": "Other",
+      "folder_name": "other",
+      "service_title": "Engineer Portrait During Drydock Welding",
+      "technical_description": "Portrait photo of a marine engineer/supervisor in a yellow hard hat in drydock, with stern scaffolding, a propeller, and an active welding arc visible behind him. Better suited for an 'About Us' or team section rather than a service gallery.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.13.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Blade Removal With Chain Blocks",
+      "technical_description": "Weathered steel rudder blade suspended on chain blocks beneath the vessel's stern during drydock disassembly, with a technician working from adjacent scaffolding and another observing from blocks on the left.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.17 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Tides Marine Dripless Shaft Seal",
+      "technical_description": "Installed Tides Marine dripless shaft seal assembly (Serial No. 222993) showing the blue silicone bellows, stainless hose clamps, cooling water lines, and shaft housing inside the vessel's stern tube area.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.17.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Tides Marine Shaft Seal Label Close-Up",
+      "technical_description": "Close-up side angle of the Tides Marine dripless shaft seal (Serial No. 222993), showing the identification plate, corroded hose clamp connections on the cooling lines, and the black rotor seal collar.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.18 (1).jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Blue Gear Unit Pinion Inspection",
+      "technical_description": "Top-down close-up of technicians inspecting the keyed spur gear on a blue-painted marine drive/actuator unit (slightly soft focus). Confirm the exact component (e.g., engine turning gear or starter/pump drive) before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.18 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Marine Shaft Mounted on Workshop Lathe",
+      "technical_description": "Large steel marine shaft with a threaded end and white NDT contrast coating chucked horizontally on a heavy-duty workshop lathe for inspection or machining.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.18.jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Blue Drive Motor & Pinion Gear",
+      "technical_description": "Side view of the removed blue-painted drive/gear unit showing its toothed pinion gear and mounting flange. Confirm the exact equipment identity before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.19 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Rigged Shaft Above Drydock Scaffolding",
+      "technical_description": "Marine shaft suspended in lifting slings and chain blocks alongside drydock scaffolding. Flagged because the top edge of the photo is partially obscured by a finger/object over the lens.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.19 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Magnetic Particle Inspection on Lathe",
+      "technical_description": "NDT technician in red coveralls applying a green Magnaflux magnetic yoke and aerosol spray to inspect a white-contrast-coated shaft mounted in a workshop lathe, with a surveyor documenting the process.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.19 (3).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Primed Steel Ladders & Frames",
+      "technical_description": "Stack of red-oxide primed fabricated steel ladder sections and structural frames stored outdoors in the shipyard/workshop yard. Confirm exact vessel application before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.19.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Primed Tubular Grating & Frames",
+      "technical_description": "Row of freshly red-oxide primed tubular steel racks/guards stacked atop long fabricated beams in the yard. Confirm exact component identity before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.20 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Stern Tube Lip Seal Measurement",
+      "technical_description": "Technician in orange coveralls using a large vernier caliper to measure the inner diameter of a black elastomeric lip seal seated inside a bronze stern tube seal housing.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.20 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Stern Tube Seal Ring Removal",
+      "technical_description": "Gloved technician inspecting a removed black rubber stern tube lip seal ring over the disassembled bronze seal flange, with socket-head cap screws placed inside.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.20 (3).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Stern Tube Seal Housing Overhaul",
+      "technical_description": "Technician using a hex key to tighten or remove socket-head fasteners on a bronze stern tube seal casing on a workbench, with an adjacent seal ring ready for servicing.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.20.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Under-Hull Rudder & Rigging Work",
+      "technical_description": "Drydock technician on scaffolding operating chain blocks rigged to a hull-mounted square flange, while welding/hot work takes place on a lower shaft/rudder stock assembly in the background.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.21 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Stern Tube Liner Bore Check",
+      "technical_description": "Technician in orange coveralls measuring the internal bore diameter of a machined steel stern tube seal liner/sleeve with a large vernier caliper.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.21.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Vernier Caliper Liner Inspection",
+      "technical_description": "Close-up of the vernier caliper positioned across the machined steel stern tube seal liner/sleeve during dimensional verification. Alternate angle of 07.13.21 (1).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.53.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Disassembled Stern Tube Seal Flange",
+      "technical_description": "Close-up of the weathered bronze stern tube seal housing pulled back along the dark shaft sleeve in drydock, exposing the mating faces and bolt holes during overhaul.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.54 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Stern Tube Seal Sleeve Separation",
+      "technical_description": "Side view of the separated stern tube seal housing, polished chrome/steel liner sleeve, and bolted retaining flange along the propeller shaft during drydock inspection.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.54.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Stern Tube Liner Wear Inspection",
+      "technical_description": "Close-up of a disassembled steel stern tube seal liner/sleeve between its bolted flanges during drydock inspection, showing circumferential wear grooves and surface staining along the sealing track.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.55 (1).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Anchor Windlass Brake Band Overhaul",
+      "technical_description": "Deck view of an anchor windlass gypsy wheel and bolted/riveted brake band suspended on chain blocks during removal or adjustment, with heavy anchor chain on the left.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.55 (2).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Windlass Brake Handwheel & Spindle",
+      "technical_description": "Close-up of the corroded manual brake handwheel, threaded screw spindle, and green-painted windlass frame housing on deck during brake servicing.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.55.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Windlass Brake Handwheel & Drum",
+      "technical_description": "Blurred close-up of the anchor windlass brake handwheel with the drum and gypsy wheel visible out of focus in the background.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.56 (1).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Windlass Brake Drum Grinding / Hot Work",
+      "technical_description": "Side view of the green anchor windlass brake drum and hinged brake band assembly with grinding/welding sparks at the lower bracket on deck.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.56.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Removed Windlass Brake Band",
+      "technical_description": "Detached curved steel brake band lying on the green vessel deck after stripping the worn friction lining, showing rivet holes and corroded scale debris.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.57 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Grinding Tubular Steel Frames",
+      "technical_description": "Technician using an angle grinder to prep a stack of bare welded tubular steel grating/rack frames in the fabrication yard. Confirm exact vessel component before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.57 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Grinding Tubular Steel Frames",
+      "technical_description": "Alternate frame of the technician grinding the stack of welded tubular steel frames in the yard. Nearly identical to 07.17.57 (1).",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.57.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Windlass Brake Band Rivet/Bolt Close-Up",
+      "technical_description": "Close-up of the green-painted anchor windlass brake band showing brass fastener rows securing the brake lining, with paint flaking and bright glare at the top.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.59 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Bare vs. Primed Tubular Steel Frames",
+      "technical_description": "Overhead comparison showing unpainted welded tubular steel frames (top) alongside finished red-oxide primed frames (bottom) in the yard. Confirm exact component identity before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.59 (2).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Windlass Brake Band Brass Fasteners",
+      "technical_description": "Close-up of a green-painted anchor windlass brake band fitted with new brass bolts/nuts securing the friction lining, alongside the threaded brake spindle and protective cloth.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.59.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Grinding Tubular Steel Frames",
+      "technical_description": "Technician in blue coveralls using an angle grinder to prep a stack of bare welded tubular steel frames in the yard, with sparks flying and another frame in the foreground. Confirm exact vessel application before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.00 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Loading Primed Steel Ladders & Frames",
+      "technical_description": "Two workers standing on the bed of a flatbed truck loaded with red-oxide primed fabricated steel ladder sections and tubular frames for transport. Confirm exact vessel application before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.00 (2).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Windlass Brake Band Bolt Inspection",
+      "technical_description": "Side view of the green-painted anchor windlass brake band on deck showing rows of corroded studs/nuts, the top lifting lug, and flaking paint prior to refurbishment.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.00 (3).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Corroded Windlass Brake Drum Surface",
+      "technical_description": "Close-up of the heavily rusted steel contact surface of the green anchor windlass brake drum/band rim with paint peeling along the edge.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.00.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Stacked Primed Steel Ladder Sections",
+      "technical_description": "Motion-blurred outdoor yard shot of stacked red-oxide primed fabricated steel ladder sections next to a green-tarped object.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.01 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Unpainted Steel Ladder Fabrication",
+      "technical_description": "Long view down a stack of bare, unpainted welded steel ladder sections laid on the fabrication yard ground before surface prep and priming. Confirm exact vessel application before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.01 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Spray-Priming Steel Ladder Sections",
+      "technical_description": "Painter using a pneumatic spray gun to coat fabricated steel ladder sections resting on timber blocks with red-oxide primer in the yard. Confirm exact vessel application before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.01 (3).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Steel Ladder Fit-Up & Alignment",
+      "technical_description": "Two fabricators aligning rungs between two steel flat-bar stringers prior to welding in the fabrication yard. Confirm exact vessel application before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.01.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Unpainted Steel Ladder Fabrication",
+      "technical_description": "Alternate frame of the bare, unpainted welded steel ladder sections laid on the fabrication yard ground. Nearly identical to 07.18.01 (1).",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.00.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Offshore Deck Crane Rigging Operation",
+      "technical_description": "Crew in red coveralls rigging a heavy, rusted cylindrical marine buoy/swivel assembly on a vessel's wooden working deck using chains and a Heila HLRM 140/4S knuckle-boom crane. Confirm exact component identity before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.01 (1).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Offshore Deck Crane Rigging Operation",
+      "technical_description": "Slightly wider alternate frame of the crew in red coveralls rigging the rusted cylindrical assembly under the Heila HLRM 140/4S crane on deck. Very similar to 07.22.00.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.01 (2).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Hydraulic Cylinder Rigging on Deck",
+      "technical_description": "Four technicians wearing life jackets and hard hats attaching lifting slings to a yellow marine hydraulic cylinder with its chrome piston rod extended on deck prior to installation or removal.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.01.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Offshore Deck Crane Rigging Operation",
+      "technical_description": "Alternate frame of the crew in red coveralls rigging the heavy rusted assembly under the Heila HLRM 140/4S crane on deck. Nearly identical to 07.22.00 and 07.22.01 (1).",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.02 (1).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Hydraulic Cylinder Rigging on Deck",
+      "technical_description": "Alternate frame of the four technicians rigging lifting slings onto the yellow hydraulic cylinder on deck. Nearly identical to 07.22.01 (2).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.02.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Confined Space Tank Inspection",
+      "technical_description": "Top-down view through an open deck manhole into a vessel tank/void space showing two inspectors in orange coveralls examining internal steel structure, a rusty grate/opening, and an access ladder.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.04.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Tank 3S Manhole Cover Inspection",
+      "technical_description": "Close-up of an opened bolted blue manhole cover stenciled '3S' showing localized edge corrosion around the bolt holes, adjacent to the open tank access coaming and ladder.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.05 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Severe Structural Steel Wastage",
+      "technical_description": "Close-up of a large corroded hole rusted through a green-painted deck/structural steel plating enclosure, exposing internal framing and a heavily scaled pipe run requiring steel renewal.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.05.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Manhole Flange & Ladder Corrosion",
+      "technical_description": "Close-up looking into the open tank manhole showing heavy flange rim corrosion, removed dome nuts placed on the deck beside the studs, and rusted upper ladder rungs inside.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.06 (1).jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Heat Exchanger Bonnet & Piping Check",
+      "technical_description": "Slightly soft-focus engine room photo of a technician pointing to the bolted end cover (bonnet) of a grey-painted heat exchanger/cooler connected to flanged piping showing rust staining. Confirm exact system before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.06 (2).jpeg",
+      "suggested_tab": "Piping & Valve Systems",
+      "folder_name": "piping-and-valve-systems",
+      "service_title": "Green Flanged Manifold & Spool Measurement",
+      "technical_description": "Technician in orange coveralls using a tape measure to verify dimensions along green-painted flanged pipe/valve manifold frames mounted on deck. Confirm exact system before publishing.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.06.jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Heat Exchanger Flanged Piping Corrosion",
+      "technical_description": "Close-up of vertical grey-painted flanged piping connected to an engine room heat exchanger/cooler showing heavy rust streaking and flange corrosion, partially obscured by a blurred yellow foreground object.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.07 (1).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Towing Winch Warping Head Inspection",
+      "technical_description": "End-on view of a heavy mooring/towing winch warping head mounted on a freshly red-primed side bracket on deck, with slight lens glare from backlighting.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.07 (2).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Towing Winch Warping Head Inspection",
+      "technical_description": "Alternate end-on frame of the mooring/towing winch warping head mounted on the red-primed side bracket. Nearly identical to 07.22.07 (1).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.07.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Winch Warping Head & Foundation Bracket",
+      "technical_description": "Angled side view of the towing winch warping head and freshly red-primed bearing support bracket bolted to the deck foundation frame.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.08 (1).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Winch Shaft Bracket Welding on Deck",
+      "technical_description": "Welder in protective helmet and red gloves performing arc welding around the exposed winch drum shaft housing after removal of the warping head.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.08.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Detached Warping Head Servicing",
+      "technical_description": "Technician seated on deck cleaning and inspecting the bore/face of the removed winch warping head, with a portable fire extinguisher, welding mask, and vernier caliper nearby.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.09.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Warping Head Inspection & Caliper",
+      "technical_description": "Closer angle of the technician inspecting the detached winch warping head on deck, with a large vernier caliper resting on the adjacent yellow bitt/capstan.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.10 (1).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Winch Shaft & Bronze Bushing Fit-Up",
+      "technical_description": "Close-up of the machined steel winch drum shaft end fitted with a clean bronze bearing/thrust ring and grease fitting prior to warping head reinstallation.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.10 (2).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Reinstalling Winch Warping Head",
+      "technical_description": "Crew rigging and guiding the detached warping head onto the winch shaft end using a chain block. Flagged due to heavy lens haze/fogging.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.10 (3).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Reinstalling Winch Warping Head",
+      "technical_description": "Alternate frame of the crew rigging and guiding the detached warping head onto the winch shaft end using a chain block. Flagged due to heavy lens haze/fogging and near-duplication of 07.22.10 (2).",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.10.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Winch Shaft Keyway & Grease Fitting",
+      "technical_description": "Close-up of the machined winch drum shaft journal showing the fitted half-moon/Woodruff key, bronze thrust collar with grease nipple, and old grease around the bearing seal.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.11.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Hydraulic Puller Setup on Winch Head",
+      "technical_description": "Technician operating a hydraulic jacking/puller bar rigged across the front of the towing winch warping head with a chain block suspended beside it on deck.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.12 (1).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Towing Winch & Deck Lifting Davit",
+      "technical_description": "Side view of the towing/mooring winch warping head next to an erected steel jib/davit frame used for hoisting during deck overhaul.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.12 (2).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Aligning Hydraulic Fixture in Warping Head",
+      "technical_description": "Two technicians (one in a yellow hard hat and one with a lifted welding shield) adjusting a spring-loaded hydraulic/mechanical puller fixture inside the winch warping head bore.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.12.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Warping Head Installation on Shaft",
+      "technical_description": "Close-up of the winch warping head partially slid onto the clean machined drum shaft journal between the outer bearing housing and hub, with fresh grease visible around the seal.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.24.30 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Bow Hull Plate Crop & Renewal",
+      "technical_description": "View of a vessel's red-coated bow resting on timber blocks in an outdoor slipway yard, showing multiple welded steel hull plate renewal patches, chalk layout markings, a blasting pot, and a deflated marine airbag in the foreground.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.24.30 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Sea Chest Grating & Internal Piping",
+      "technical_description": "Close-up of a vessel's vertical bar sea chest intake opening above timber keel blocks, showing internal piping behind the steel strainer bars during drydock inspection.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.24.30.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Vessel on Slipway With Marine Airbags",
+      "technical_description": "Wide view of a blue-and-red vessel supported on wooden cribbing blocks in the slipway yard, with large deflated rubber launching airbags laid out in the foreground.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.24.31 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Spring-Loaded Bronze Seal Housing",
+      "technical_description": "Top-down workshop view of a clean, disassembled split bronze shaft/stern tube seal housing showing internal spring-loaded pins and bolted flange holes resting on protective plastic sheeting.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.24.31 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Azimuth Thruster Nozzle & Pod Overhaul",
+      "technical_description": "Workshop view of a dismantled azimuth thruster Kort nozzle/duct resting on steel stands, with the lower gearbox pod housing and exposed propeller shaft supported on wooden pallets and cribbing inside.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.24.31.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Intermediate Shaft & Bearing Inspection",
+      "technical_description": "Intermediate propeller shaft suspended on chain blocks inside the shaft tunnel, exposing large spherical roller plummer-block bearings with the lower bearing housings opened below.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.24.32 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Thruster Bevel Gear Assembly Rigging",
+      "technical_description": "Dismantled thruster spiral bevel gear and lower housing assembly suspended vertically in lifting slings over a wooden pallet in the workshop for inspection and servicing.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.24.32 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Staged Thruster Bevel Gear Units",
+      "technical_description": "Row of three dismantled azimuth thruster bevel gear and lower housing assemblies staged vertically on workshop stands with protective plastic wrapping over the upper shafts.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.24.32 (3).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Spiral Bevel Gear Inspection",
+      "technical_description": "Close-up workshop view of a clean, dismantled spiral bevel ring gear and bolted mounting flange resting on a steel stand for tooth and bearing inspection.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.24.32 (4).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Offshore Vessel Drydocking",
+      "technical_description": "Bow-on view of an offshore vessel fitted with a bow helideck sitting on keel blocks inside a drydock, showing blue topsides, red antifouling bulbous bow, and a dockside gantry crane.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.24.32.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Bevel Gear Shaft Installation",
+      "technical_description": "Workshop crew using a yellow lifting sling to guide a large horizontal spiral bevel gear and shaft assembly into the open cylindrical pod housing of an azimuth thruster.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.24.33.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Propeller Removal from Azimuth Thruster",
+      "technical_description": "Drydock view beneath a vessel's stern showing the red-coated azimuth thruster nozzle and pod with the shaft exposed and the removed four-blade bronze propeller resting on a pallet below.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.25.48.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Propeller Shaft Alignment Through Strut",
+      "technical_description": "Two technicians under a vessel's hull in drydock feeding and aligning a stainless steel propeller shaft through the stern strut (P-bracket) bearing using a chain rigging setup.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.25.49 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Port Propeller & Shaft Assembly",
+      "technical_description": "Workshop view of a polished four-blade bronze propeller (marked 'POT' for port side) fitted onto a machined stainless steel propeller shaft ready for installation.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.25.49 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Teignbridge Propeller Inspection",
+      "technical_description": "Workshop view of a four-blade bronze Teignbridge propeller tagged 'GULF CRAFT 25 x 30.5 x RH' resting on a steel plate prior to installation. Slightly softer near-duplicate of 07.25.49 (3).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.25.49 (3).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Teignbridge Propeller Inspection",
+      "technical_description": "Clear close-up of the four-blade bronze Teignbridge propeller labeled 'GULF CRAFT 25 x 30.5 x RH' showing the machined keyway bore and blade surface finish in the workshop.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.25.49.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Port Propeller & Shaft Assembly",
+      "technical_description": "Alternate frame of the polished four-blade bronze propeller marked 'POT' (port side) mounted on a stainless steel shaft in the workshop. Nearly identical to 07.25.49 (1).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.25.50.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Installed Four-Blade Propeller in Drydock",
+      "technical_description": "Drydock view beneath the vessel's red-coated stern showing the installed four-blade bronze propeller (with Gulf Craft 25x30.5xRH tag) secured by a brass nut ahead of the rudder, with hand tools on the floor.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.25.52.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Machined Propeller Shafts in Storage",
+      "technical_description": "Workshop view of newly machined stainless steel threaded propeller shafts wrapped in pink protective mesh sleeves alongside plastic-wrapped shafts staged on stands.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.26.41.jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Workshop Welding / Machining Operation",
+      "technical_description": "Motion-blurred, low-light photo of two technicians in hard hats and coveralls working at a shop machine/welding station. Too dark and blurry to identify the exact component.",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.22.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "New vs. Worn Shaft Journal Comparison",
+      "technical_description": "Close-up comparison of two steel shafts laid side by side, showing a smooth machined surface on the upper shaft versus severe scoring, pitting, and wear bands on the lower shaft.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.23.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "New vs. Worn Splined Shaft Comparison",
+      "technical_description": "Full-length comparison resting on a workshop lathe bed, showing a newly fabricated stainless steel shaft with threaded end (left) alongside the worn, scored original splined shaft (right).",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.24 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Crew/Patrol Boat MC1 Afloat (Bow)",
+      "technical_description": "Waterfront view of the white-and-grey fast crew/patrol boat marked 'MC1' afloat, showing its bow, cabin windows, liferaft canister, and roof-mounted radar arch.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.24 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Crew/Patrol Boat MC1 Afloat (Stern)",
+      "technical_description": "Waterfront view of the aft section of crew/patrol boat 'MC1' afloat with a dark rear hatch/engine cover propped open during inspection or servicing.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.24.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Crew/Patrol Boat MC1 Afloat (Stern)",
+      "technical_description": "Slightly motion-blurred alternate frame of the white-and-grey fast crew/patrol boat marked 'MC1' afloat with its dark rear hatch propped open. Near-duplicate of 07.28.24 (2).",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.25 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Universal Joint (Cardan) Inspection",
+      "technical_description": "Removed double universal joint assembly resting on concrete during teardown, showing emulsified white grease/water contamination around the bearing caps and yoke seals.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.25.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "U-Joint Internal Spline Inspection",
+      "technical_description": "Close-up of a technician holding the removed universal joint yoke to inspect the internal machined splined bore for wear, galling, and lubrication condition.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.26 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Failed Double U-Joint Housing Inspection",
+      "technical_description": "Close-up inside the cylindrical drive housing showing a damaged/sheared double universal joint yoke and exposed cross trunnion pin prior to replacement.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.26.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Universal Joint (Cardan) Inspection",
+      "technical_description": "Alternate top-down view of the removed double universal joint yoke on concrete showing emulsified grease and water ingress around the cross bearings.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.27 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Failed Double U-Joint Housing Inspection",
+      "technical_description": "Alternate frame of the damaged/sheared double universal joint inside the cylindrical drive housing. Nearly identical to 07.28.26 (1).",
+      "needs_review": true
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.27 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Fouled Stern Drive / Bellows Assembly",
+      "technical_description": "Disassembled marine stern drive/outdrive coupling and bellows housing resting on timber blocks, showing heavy barnacle fouling, corrosion, and tangled debris wrapped around the shaft.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.27 (3).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Worn Splined Drive Shaft & Seal",
+      "technical_description": "Close-up of a corroded, threaded splined output shaft protruding through its housing seal collar, showing localized rust pitting and grease staining along the splines.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.27.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Stern Drive Threaded Coupling Ring",
+      "technical_description": "Close-up of the fouled cylindrical drive housing, spherical collar, and threaded retaining ring during teardown and cleaning.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.29.26.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Tugboat Bow Hull Repair in Drydock",
+      "technical_description": "Bow view of the green-and-cream tugboat 'M.T. OLUM...' sitting on keel blocks inside a drydock with bow shell plating cropped open for steel renewal and anchor chains ranged on the dock floor.",
+      "needs_review": false
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.29.27.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Four-Blade Kaplan Propeller Inspection",
+      "technical_description": "Close-up of a removed four-blade bronze nozzle/Kaplan-style propeller resting on the workshop floor, showing the keyed central hub bore, bolt/dowel holes, minor surface pitting, and blade edge wear prior to refurbishment.",
+      "needs_review": false
+    }
+  ],
+  "review_queue": [
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.27.13.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Propeller Shaft Lathe Machining",
+      "technical_description": "A long marine shaft supported in a steady rest on a horizontal workshop lathe during machining, with technicians in hard hats monitoring the setup. This frame is slightly blurry and appears to be a duplicate angle of image 06.27.14.",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle; Image quality (blur/haze/glare/obstruction)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.32.55.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "SKF Shaft Roller Bearing Inspection",
+      "technical_description": "Close-up of a mounted SKF roller bearing packed with blue grease on a shaft journal. The engraved marking on the outer ring appears partially blurred; confirm the exact bearing designation before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Image quality (blur/haze/glare/obstruction)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.33.00.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Intermediate Shaft Bearing and Liner",
+      "technical_description": "Alternate angle of the exposed shaft bearing seated in its open lower pillow-block housing, with a protective diamond-plate guard behind it and a bronze/brass shaft liner visible in the foreground.",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.38.43.jpeg",
+      "suggested_tab": "Deck Machinery",
+      "folder_name": "deck-machinery",
+      "service_title": "Pinion Gear Shaft Journal Inspection",
+      "technical_description": "Close-up of a keyed shaft journal directly adjacent to a spur gear, showing a wire rope sling attached and worn/ground surface buildup ready for restoration. Confirm the exact machinery source (e.g., windlass, winch, or steering gear).",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.38.47 (1).jpeg",
+      "suggested_tab": "Welding & Steelwork",
+      "folder_name": "welding-and-steelwork",
+      "service_title": "Gear Shaft Heating or Welding",
+      "technical_description": "Low-light shot of the green-painted spur gear shaft wrapped with protective cloth on one side, with a glowing hot area visible on the opposite journal next to the gear teeth. Confirm whether this shows weld buildup or thermal straightening/heating.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.45.45.jpeg",
+      "suggested_tab": "Other",
+      "folder_name": "other",
+      "service_title": "Engineer Portrait Beneath Drydocked Stern",
+      "technical_description": "Portrait photo of a marine technician in coveralls standing inside the drydock directly in front of the vessel's rudder, sacrificial anodes, and four-blade propeller. Better suited for an 'About Us' or team section rather than a service gallery.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Portrait / team photo"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.48.04.jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Heat Exchanger Bundle & Gasket",
+      "technical_description": "Alternate angle of the open shell-and-tube heat exchanger displaying copper-alloy tubes with purple inserts/plugs in selected ends and a black 'EBI SEAL UNIVERSAL GASKET' seated on the flange face, beside the removed perforated tube sheet.",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.50.20 (3).jpeg",
+      "suggested_tab": "Other",
+      "folder_name": "other",
+      "service_title": "Engineer Portrait During Drydock Welding",
+      "technical_description": "Portrait photo of a marine technician in a yellow hard hat in drydock, with scaffolding, twin propellers, and an active welding arc visible behind him. Better suited for an 'About Us' or team section rather than a service gallery.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Portrait / team photo"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.52.30 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Drydocked Vessel Stern Overview",
+      "technical_description": "Full stern view of the drydocked twin-screw vessel with both shrouded propellers, rudders, and scaffolding visible. Very similar framing to 06.52.29 and 06.52.30.",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.52.30.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Drydocked Vessel Stern Overview",
+      "technical_description": "Alternate frame of the full stern view showing the vessel's twin shrouded propellers, scaffolding, and dock crew. Nearly identical to 06.52.30 (2).",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.55.26.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Removed Flanged Sleeves and Rings",
+      "technical_description": "Four black-coated four-bolt flanged cylindrical sleeves laid out on a white surface next to a pile of corroded silver-grey metallic rings. Confirm the exact component identity (e.g., stern tube seal housings, anodes, or retaining rings) before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.48.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Propeller Blade Polishing in Nozzle",
+      "technical_description": "Technician in a red hard hat and mask using a handheld grinder to dress and polish a four-blade bolted-hub propeller inside a grey Kort nozzle. Nearly identical frame to 06.57.47.",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.50.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Bow Thruster Flange and Shaft",
+      "technical_description": "Closer view of the removed bow thruster gear unit flange, hydraulic ports, and keyed shaft resting on timber blocks. Nearly identical framing to 06.57.49 and 06.57.51.",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.51.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Bow Thruster Flange and Shaft",
+      "technical_description": "Alternate frame of the removed bow thruster gear pod showing the mounting flange, bolt circle, and keyed input shaft on wooden dunnage. Duplicate angle of 06.57.50.",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.52.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Bow Thruster Pod Removal in Drydock",
+      "technical_description": "Slightly shifted frame of the drydock crew guiding the suspended bow thruster gear unit below the open hull tunnel. Nearly identical to 06.57.51 (2).",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.57.53 (1).jpeg",
+      "suggested_tab": "Electrical & Automation",
+      "folder_name": "electrical-and-automation",
+      "service_title": "Thruster Electric Motor Alignment",
+      "technical_description": "Technicians inside the machinery space positioning a large grey cylindrical electric motor with a blue shaft coupling, suspended on lifting rigging. Confirm whether it is the bow thruster drive motor or another auxiliary motor.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.59.04 (3).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Installation Behind Kort Nozzle",
+      "technical_description": "Alternate frame of technicians rigging and positioning the rudder blade in front of the Kort nozzle using chain blocks. Nearly identical to 06.59.04 (2).",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 06.59.04.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Freshly Painted Vessel Bow in Drydock",
+      "technical_description": "Alternate front view of the repainted orange-and-red vessel resting on keel blocks in drydock. Very similar framing to 06.59.03 (1) and 06.59.04 (1).",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.55.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Suspended CPP Hub Flange Face",
+      "technical_description": "Slightly closer alternate angle of the machined bronze CPP hub flange suspended on chain blocks in drydock. Nearly identical to 07.02.54 (1).",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.56 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Hub Internal Threads Close-Up",
+      "technical_description": "Close-up shot looking inside the machined CPP hub housing, showing clean threaded bolt holes along the bronze flange rim and the central shaft nut/collar. Slightly soft focus.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Image quality (blur/haze/glare/obstruction)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.56.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Blade Dye Penetrant NDT",
+      "technical_description": "Single detached bronze CPP blade resting on timber blocks, coated with white NDT developer and reddish dye penetrant residue around the blade surface and three-hole mounting foot. Slightly blurry image.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Image quality (blur/haze/glare/obstruction)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.02.58.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "CPP Sliding Block & Carrier Plate",
+      "technical_description": "Alternate overhead view of the 'STBD'-marked CPP sliding block resting on the machined blade carrier flange showing bolt holes and minor surface staining prior to cleaning.",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.05.59.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Open CPP Blade Mounting Port",
+      "technical_description": "Close-up of the exposed CPP hub blade mounting port showing the bronze sealing ring, bolt hole circle, and barnacle fouling on the hub casing. Very similar framing to 07.05.58 (3).",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.06.40.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Suspended Propeller & Tailshaft Removal",
+      "technical_description": "Alternate frame of the fouled four-blade propeller and tailshaft suspended in lifting slings outside the stern. Nearly identical to 07.06.40 (2).",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.09.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Rudder Rigging & Anode Fit-Up",
+      "technical_description": "Alternate frame of the technicians on scaffolding working with chain blocks around the red rudder blade fitted with sacrificial anodes. Nearly identical to 07.13.09 (1).",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.13 (2).jpeg",
+      "suggested_tab": "Other",
+      "folder_name": "other",
+      "service_title": "Engineer Portrait During Drydock Welding",
+      "technical_description": "Portrait photo of a marine engineer/supervisor in a yellow hard hat in drydock, with stern scaffolding, a propeller, and an active welding arc visible behind him. Better suited for an 'About Us' or team section rather than a service gallery.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Portrait / team photo"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.18 (1).jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Blue Gear Unit Pinion Inspection",
+      "technical_description": "Top-down close-up of technicians inspecting the keyed spur gear on a blue-painted marine drive/actuator unit (slightly soft focus). Confirm the exact component (e.g., engine turning gear or starter/pump drive) before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Image quality (blur/haze/glare/obstruction)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.18.jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Blue Drive Motor & Pinion Gear",
+      "technical_description": "Side view of the removed blue-painted drive/gear unit showing its toothed pinion gear and mounting flange. Confirm the exact equipment identity before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.19 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Rigged Shaft Above Drydock Scaffolding",
+      "technical_description": "Marine shaft suspended in lifting slings and chain blocks alongside drydock scaffolding. Flagged because the top edge of the photo is partially obscured by a finger/object over the lens.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Image quality (blur/haze/glare/obstruction)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.19 (3).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Primed Steel Ladders & Frames",
+      "technical_description": "Stack of red-oxide primed fabricated steel ladder sections and structural frames stored outdoors in the shipyard/workshop yard. Confirm exact vessel application before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.19.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Primed Tubular Grating & Frames",
+      "technical_description": "Row of freshly red-oxide primed tubular steel racks/guards stacked atop long fabricated beams in the yard. Confirm exact component identity before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.13.21.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Vernier Caliper Liner Inspection",
+      "technical_description": "Close-up of the vernier caliper positioned across the machined steel stern tube seal liner/sleeve during dimensional verification. Alternate angle of 07.13.21 (1).",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.55.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Windlass Brake Handwheel & Drum",
+      "technical_description": "Blurred close-up of the anchor windlass brake handwheel with the drum and gypsy wheel visible out of focus in the background.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Image quality (blur/haze/glare/obstruction)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.57 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Grinding Tubular Steel Frames",
+      "technical_description": "Technician using an angle grinder to prep a stack of bare welded tubular steel grating/rack frames in the fabrication yard. Confirm exact vessel component before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.57 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Grinding Tubular Steel Frames",
+      "technical_description": "Alternate frame of the technician grinding the stack of welded tubular steel frames in the yard. Nearly identical to 07.17.57 (1).",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.57.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Windlass Brake Band Rivet/Bolt Close-Up",
+      "technical_description": "Close-up of the green-painted anchor windlass brake band showing brass fastener rows securing the brake lining, with paint flaking and bright glare at the top.",
+      "needs_review": false,
+      "review_reason": "Image quality (blur/haze/glare/obstruction)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.59 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Bare vs. Primed Tubular Steel Frames",
+      "technical_description": "Overhead comparison showing unpainted welded tubular steel frames (top) alongside finished red-oxide primed frames (bottom) in the yard. Confirm exact component identity before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.17.59.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Grinding Tubular Steel Frames",
+      "technical_description": "Technician in blue coveralls using an angle grinder to prep a stack of bare welded tubular steel frames in the yard, with sparks flying and another frame in the foreground. Confirm exact vessel application before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.00 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Loading Primed Steel Ladders & Frames",
+      "technical_description": "Two workers standing on the bed of a flatbed truck loaded with red-oxide primed fabricated steel ladder sections and tubular frames for transport. Confirm exact vessel application before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.00.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Stacked Primed Steel Ladder Sections",
+      "technical_description": "Motion-blurred outdoor yard shot of stacked red-oxide primed fabricated steel ladder sections next to a green-tarped object.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Image quality (blur/haze/glare/obstruction)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.01 (1).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Unpainted Steel Ladder Fabrication",
+      "technical_description": "Long view down a stack of bare, unpainted welded steel ladder sections laid on the fabrication yard ground before surface prep and priming. Confirm exact vessel application before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.01 (2).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Spray-Priming Steel Ladder Sections",
+      "technical_description": "Painter using a pneumatic spray gun to coat fabricated steel ladder sections resting on timber blocks with red-oxide primer in the yard. Confirm exact vessel application before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.01 (3).jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Steel Ladder Fit-Up & Alignment",
+      "technical_description": "Two fabricators aligning rungs between two steel flat-bar stringers prior to welding in the fabrication yard. Confirm exact vessel application before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.18.01.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Unpainted Steel Ladder Fabrication",
+      "technical_description": "Alternate frame of the bare, unpainted welded steel ladder sections laid on the fabrication yard ground. Nearly identical to 07.18.01 (1).",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.00.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Offshore Deck Crane Rigging Operation",
+      "technical_description": "Crew in red coveralls rigging a heavy, rusted cylindrical marine buoy/swivel assembly on a vessel's wooden working deck using chains and a Heila HLRM 140/4S knuckle-boom crane. Confirm exact component identity before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.01 (1).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Offshore Deck Crane Rigging Operation",
+      "technical_description": "Slightly wider alternate frame of the crew in red coveralls rigging the rusted cylindrical assembly under the Heila HLRM 140/4S crane on deck. Very similar to 07.22.00.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.01.jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Offshore Deck Crane Rigging Operation",
+      "technical_description": "Alternate frame of the crew in red coveralls rigging the heavy rusted assembly under the Heila HLRM 140/4S crane on deck. Nearly identical to 07.22.00 and 07.22.01 (1).",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.02 (1).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Hydraulic Cylinder Rigging on Deck",
+      "technical_description": "Alternate frame of the four technicians rigging lifting slings onto the yellow hydraulic cylinder on deck. Nearly identical to 07.22.01 (2).",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.06 (1).jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Heat Exchanger Bonnet & Piping Check",
+      "technical_description": "Slightly soft-focus engine room photo of a technician pointing to the bolted end cover (bonnet) of a grey-painted heat exchanger/cooler connected to flanged piping showing rust staining. Confirm exact system before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Image quality (blur/haze/glare/obstruction)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.06 (2).jpeg",
+      "suggested_tab": "Piping & Valve Systems",
+      "folder_name": "piping-and-valve-systems",
+      "service_title": "Green Flanged Manifold & Spool Measurement",
+      "technical_description": "Technician in orange coveralls using a tape measure to verify dimensions along green-painted flanged pipe/valve manifold frames mounted on deck. Confirm exact system before publishing.",
+      "needs_review": true,
+      "review_reason": "needs_review=True"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.06.jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Heat Exchanger Flanged Piping Corrosion",
+      "technical_description": "Close-up of vertical grey-painted flanged piping connected to an engine room heat exchanger/cooler showing heavy rust streaking and flange corrosion, partially obscured by a blurred yellow foreground object.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Image quality (blur/haze/glare/obstruction)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.07 (1).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Towing Winch Warping Head Inspection",
+      "technical_description": "End-on view of a heavy mooring/towing winch warping head mounted on a freshly red-primed side bracket on deck, with slight lens glare from backlighting.",
+      "needs_review": false,
+      "review_reason": "Image quality (blur/haze/glare/obstruction)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.07 (2).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Towing Winch Warping Head Inspection",
+      "technical_description": "Alternate end-on frame of the mooring/towing winch warping head mounted on the red-primed side bracket. Nearly identical to 07.22.07 (1).",
+      "needs_review": false,
+      "review_reason": "Near-duplicate / alternate angle"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.10 (2).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Reinstalling Winch Warping Head",
+      "technical_description": "Crew rigging and guiding the detached warping head onto the winch shaft end using a chain block. Flagged due to heavy lens haze/fogging.",
+      "needs_review": true,
+      "review_reason": "needs_review=True; Image quality (blur/haze/glare/obstruction)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.22.10 (3).jpeg",
+      "suggested_tab": "Deck Machinery & Winches",
+      "folder_name": "deck-machinery-and-winches",
+      "service_title": "Reinstalling Winch Warping Head",
+      "technical_description": "Alternate frame of the crew rigging and guiding the detached warping head onto the winch shaft end using a chain block. Flagged due to heavy lens haze/fogging and near-duplication of 07.22.10 (2).",
+      "needs_review": true,
+      "review_reason": "Blurry/hazy lens; near-duplicate of 07.22.10 (2)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.25.49 (2).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Teignbridge Propeller Inspection",
+      "technical_description": "Workshop view of a four-blade bronze Teignbridge propeller tagged 'GULF CRAFT 25 x 30.5 x RH' resting on a steel plate prior to installation. Slightly softer near-duplicate of 07.25.49 (3).",
+      "needs_review": false,
+      "review_reason": "Near-duplicate (softer) of 07.25.49 (3)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.25.49.jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Port Propeller & Shaft Assembly",
+      "technical_description": "Alternate frame of the polished four-blade bronze propeller marked 'POT' (port side) mounted on a stainless steel shaft in the workshop. Nearly identical to 07.25.49 (1).",
+      "needs_review": false,
+      "review_reason": "Near-duplicate of 07.25.49 (1)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.26.41.jpeg",
+      "suggested_tab": "Main & Auxiliary Engines",
+      "folder_name": "main-and-auxiliary-engines",
+      "service_title": "Workshop Welding / Machining Operation",
+      "technical_description": "Motion-blurred, low-light photo of two technicians in hard hats and coveralls working at a shop machine/welding station. Too dark and blurry to identify the exact component.",
+      "needs_review": true,
+      "review_reason": "Blurry and low-light; exact component unclear"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.24.jpeg",
+      "suggested_tab": "Hull & Drydocking",
+      "folder_name": "hull-and-drydocking",
+      "service_title": "Crew/Patrol Boat MC1 Afloat (Stern)",
+      "technical_description": "Slightly motion-blurred alternate frame of the white-and-grey fast crew/patrol boat marked 'MC1' afloat with its dark rear hatch propped open. Near-duplicate of 07.28.24 (2).",
+      "needs_review": true,
+      "review_reason": "Motion-blurred; near-duplicate of 07.28.24 (2)"
+    },
+    {
+      "exact_filename": "WhatsApp Image 2026-12-29 at 07.28.27 (1).jpeg",
+      "suggested_tab": "Propulsion & Shafting",
+      "folder_name": "propulsion-and-shafting",
+      "service_title": "Failed Double U-Joint Housing Inspection",
+      "technical_description": "Alternate frame of the damaged/sheared double universal joint inside the cylindrical drive housing. Nearly identical to 07.28.26 (1).",
+      "needs_review": true,
+      "review_reason": "Near-duplicate of 07.28.26 (1)"
+    }
+  ]
+}

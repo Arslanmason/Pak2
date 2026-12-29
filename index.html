@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PAK Engineering Ltd | Marine Engineering & Ship Repair Services | Naval Dockyard, Lagos</title>
+    <meta name="description" content="PAK Engineering Ltd delivers naval architectural precision, ship repair, vessel building, maintenance, pre-purchase inspection, and marine consultancy at Naval Dockyard, Victoria Island, Lagos." />
+    <meta name="keywords" content="Ship repair Lagos, Marine engineering Nigeria, Naval Dockyard Victoria Island, Vessel maintenance, Ship building, Pre-purchase vessel inspection, Marine consultancy" />
+    <meta name="theme-color" content="#0A1E3C" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="PAK Marine" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- Suppress benign WebSocket/HMR noise in AI Studio preview iframe -->
+    <script>
+      (function() {
+        const origError = console.error;
+        console.error = function(...args) {
+          if (
+            args.length > 0 &&
+            (typeof args[0] === 'string' && (args[0].includes('[vite]') || args[0].includes('websocket') || args[0].includes('WebSocket')) ||
+             args[0] === '[vite]')
+          ) {
+            console.debug(...args);
+            return;
+          }
+          origError.apply(console, args);
+        };
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="preload" as="image" href="/images/ndl_osv_drydock_lagos.webp" type="image/webp" fetchpriority="high" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-slate-950 text-white font-sans antialiased selection:bg-pak-gold selection:text-slate-950">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
